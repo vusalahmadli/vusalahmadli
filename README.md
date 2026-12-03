@@ -16,7 +16,7 @@
 
 - 👨‍💻 My projects are available **https://mosaic-m.de/**
 
-- ⚡ I do love **Photography and Hiking, jogging .**
+- ⚡ I do love **photography, hiking, jogging, reading.**
  
 - ⚡ I speak **| German | English | Turkish | Russian**
 
