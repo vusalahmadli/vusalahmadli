@@ -14,9 +14,9 @@
 
 - 📫 How to reach me **hello@ahmadli.de**
 
-- 👨‍💻 My projects are available **[here](mosaic-m.de)** **(under construction)**
+- 👨‍💻 My projects are available **[here](mosaic-m.de)**
 
-- ⚡ I do love **Photography and Hiking .**
+- ⚡ I do love **Photography and Hiking, jogging .**
  
 - ⚡ I speak **| German | English | Turkish | Russian**
 
