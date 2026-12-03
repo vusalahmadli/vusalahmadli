@@ -14,7 +14,7 @@
 
 - 📫 How to reach me **hello@ahmadli.de**
 
-- 👨‍💻 My projects are available **[[here](mosaic-m.de)](https://mosaic-m.de/)**
+- 👨‍💻 My projects are available **https://mosaic-m.de/**
 
 - ⚡ I do love **Photography and Hiking, jogging .**
  
