@@ -12,9 +12,9 @@
 
 - 👯 I’m looking to collaborate on **OpenSource Projects**
 
-- 📫 How to reach me **vusal.ahmedli@gmail.com**
+- 📫 How to reach me **hello@ahmadli.de**
 
-- 👨‍💻 My projects are available **[here](https://vusalahmadli.com)** **(under construction)**
+- 👨‍💻 My projects are available **[here](mosaic-m.de)** **(under construction)**
 
 - ⚡ I do love **Photography and Hiking .**
  
